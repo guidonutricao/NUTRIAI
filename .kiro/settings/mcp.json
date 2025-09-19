@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "command": "uvx",
+      "args": ["mcp-server-supabase"],
+      "env": {
+        "SUPABASE_URL": "https://edltacltedmixrodefzj.supabase.co",
+        "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVkbHRhY2x0ZWRtaXhyb2RlZnpqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgyMjMyNzcsImV4cCI6MjA3Mzc5OTI3N30._e-ma-MrpDBZEQSc3fEKPKV3YuDhNZZquwMPF_jiYZM"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
